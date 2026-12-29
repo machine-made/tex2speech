@@ -618,8 +618,8 @@
 - name: partial-derivative-fraction
   tag: fraction
   match:
-  - "*[1][self::m:mrow and *[1][self::m:mo][.='∂']] and"
-  - "*[2][self::m:mrow and *[1][self::m:mo][.='∂']]"
+  - "*[1][self::m:mrow and *[1][self::m:mo][.='∂' or .='𝜕' or .='𝛛' or .='𝝏' or .='𝞉' or .='𝟃']] and"
+  - "*[2][self::m:mrow and *[1][self::m:mo][.='∂' or .='𝜕' or .='𝛛' or .='𝝏' or .='𝞉' or .='𝟃']]"
   replace:
   - x: "*[1]"
   - pause: short

@@ -21,11 +21,11 @@ include-zip = []
 # The safe build of the sxd XML crates is always on. Upstream selects it with a `no-unsafe` feature, but
 # the differential test builds upstream beside this crate and both must agree on the sxd types.
 sxd-document-no-unsafe = { version = "0.4.2", features = ["no-unsafe"] }
-sxd-xpath-no-unsafe = { version = "0.5.1", features = ["no-unsafe"] }
-yaml-rust2 = "0.13"
+sxd-xpath-no-unsafe = { version = "0.5.2", features = ["no-unsafe"] }
+yaml-rust2 = "0.13.2"
 strum = { version = "0.28", features = ["derive"] }
-anyhow = "1.0"
-regex = "1.12.3"
+anyhow = "1.0.105"
+regex = "1.13.2"
 bitflags = "2.11"
 phf = { version = "0.14", features = ["macros"] }
 roman-numerals-rs = "4.1.0"
@@ -34,22 +34,22 @@ unicode-script = "0.5"
 log = "0.4"
 cfg-if = "1.0.1"
 fastrand = "2.3.0"
-html-escape = "0.3.0"
-elements_rs = { version = "0.2.8", default-features = false }
+html-escape = "0.3.1"
+elements_rs = { version = "0.2.9", default-features = false }
 # bzip2 stays on the pure-Rust libbz2-rs-sys: no C compiler is needed.
-zip = { version = "9.0", default-features = false, features = ["deflate", "bzip2"] }
+zip = { version = "9.10.0", default-features = false, features = ["deflate", "bzip2"] }
 
 [build-dependencies]
 bitflags = "2.6"
-yaml-rust2 = "0.13"
-zip = { version = "9.0", default-features = false, features = ["deflate", "bzip2"] }
+yaml-rust2 = "0.13.2"
+zip = { version = "9.10.0", default-features = false, features = ["deflate", "bzip2"] }
 
 [dev-dependencies]
-env_logger = "0.11.9"
+env_logger = "0.11.13"
 tempfile = "3.23"
 # Upstream MathCAT, for the differential test against the fork.
-mathcat = { version = "0.7.7", features = ["include-zip", "no-unsafe"] }
-math-core = { version = "0.9", default-features = false }
+mathcat = { version = "0.7.8", features = ["include-zip", "no-unsafe"] }
+math-core = { version = "0.9.1", default-features = false }
 
 [lib]
 name = "tex2speech_mathcat"
